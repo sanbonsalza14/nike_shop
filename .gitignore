@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Ignore ENV keys
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large files
+nike_db/
+image/
+image_jpg/
+
+# OS
+.DS_Store

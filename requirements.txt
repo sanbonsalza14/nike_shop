@@ -1,0 +1,25 @@
+# --- Web/API layer ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# --- Front/UI (if you still want Streamlit playground) ---
+streamlit>=1.32.0
+
+# --- LLM / Reasoning ---
+openai>=1.40.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+python-dotenv>=1.0.1
+
+# --- Vector DB ---
+chromadb>=1.2.2
+
+# --- Embedding / Vision model ---
+transformers>=4.55.0
+huggingface-hub>=0.24.0
+timm>=1.0.0
+Pillow>=11.0.0
+
+# --- Numeric / data manipulation ---
+pandas>=2.3.0
